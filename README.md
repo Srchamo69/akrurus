@@ -1,29 +1,25 @@
-# Akrurus — Galaxy Browser
+# Akrurus v2 — Galaxy Browser
 
-Akrurus es una interfaz web estática construida con HTML, CSS y JavaScript. Está preparada para publicarse gratis en Netlify desde un repositorio de GitHub.
+Sitio estático (HTML/CSS/JavaScript), sin backend, base de datos, APIs de pago ni dependencias de compilación.
 
-## Funciones de esta primera versión
+## Publicar en Netlify desde GitHub
 
-- Página principal con estética espacial.
-- Búsqueda web mediante Google.
-- Accesos rápidos a Google, TikTok, YouTube y Wikipedia.
-- Vista integrada mediante iframe.
-- Barra de direcciones, recarga, atrás, adelante y apertura externa.
-- La aplicación conserva la ruta superior `/akrurus/home` mientras navega dentro del iframe.
+- Sube el contenido de este proyecto a la raíz del repositorio.
+- En Netlify usa la rama `main`.
+- Build command: vacío.
+- Publish directory: `.`.
+- No necesita Functions ni variables de entorno.
 
-## Publicación gratuita con GitHub y Netlify
+## Funciones
 
-1. Crea un repositorio público o privado llamado `akrurus` en GitHub.
-2. Sube todos los archivos y carpetas de este proyecto, conservando la estructura.
-3. Crea una cuenta gratuita en Netlify y elige **Add new project → Import an existing project**.
-4. Conecta GitHub y selecciona el repositorio `akrurus`.
-5. Configura el directorio de publicación como `.`. No se necesita comando de build.
-6. Pulsa **Deploy**. Netlify asignará una dirección gratuita `*.netlify.app`.
+- Hasta 8 pestañas internas.
+- Solo un iframe activo a la vez para limitar memoria y CPU.
+- Búsquedas enviadas a Google.
+- Accesos rápidos y barra de direcciones.
+- Atrás/adelante dentro del historial temporal de cada pestaña.
+- Estado de pestañas solo en memoria: al recargar o cerrar la página se pierde.
+- La ruta principal permanece en `/akrurus/home`.
 
-## Límites importantes
+## Límites
 
-Esta versión no es un proxy y no oculta la actividad de red. La dirección superior permanece en `/akrurus/home`, pero el sitio visitado sigue recibiendo solicitudes desde el navegador y puede guardar datos conforme a sus propias políticas.
-
-Muchos sitios, incluidos algunos servicios grandes, envían encabezados que impiden mostrarlos dentro de iframes. En esos casos, utiliza el botón ↗ para abrir el sitio en una pestaña nueva. No se intenta eludir esas restricciones.
-
-Google Fonts se carga desde un servicio externo; si no está disponible, se usarán fuentes del sistema. No hay APIs de pago, bases de datos ni servidores propios.
+Es una interfaz de navegación basada en iframe, no un navegador independiente ni un proxy. Algunos sitios bloquean la inserción en iframes; usa el botón de abrir externamente. La dirección de la aplicación no oculta solicitudes de red ni registros de la red escolar o de los sitios visitados.
