@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="Akrurus — Galaxy Browser">
+  <title>Akrurus — Galaxy Browser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="stars stars-a" aria-hidden="true"></div>
+  <div class="stars stars-b" aria-hidden="true"></div>
+  <div class="nebula nebula-one" aria-hidden="true"></div>
+  <div class="nebula nebula-two" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/akrurus/home" aria-label="Akrurus home">
+        <span class="brand-mark">✦</span>
+        <span>AKRURUS</span>
+        <span class="brand-tag">GALAXY BROWSER</span>
+      </a>
+      <div class="top-actions">
+        <span class="privacy-chip"><span class="status-dot"></span> Sesión local</span>
+        <button class="icon-button" id="homeButton" title="Inicio" aria-label="Inicio">⌂</button>
+      </div>
+    </header>
+
+    <section class="home-view" id="homeView">
+      <div class="hero">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"><span>✦</span></div>
+        <p class="eyebrow">TU UNIVERSO DIGITAL</p>
+        <h1>Explora más allá.</h1>
+        <p class="hero-copy">Un espacio para descubrir la web.</p>
+      </div>
+
+      <form class="search-box" id="searchForm">
+        <span class="search-symbol">⌕</span>
+        <input id="searchInput" type="text" placeholder="Busca algo o escribe una dirección web..." autocomplete="off" aria-label="Buscar o escribir una dirección">
+        <button type="submit">Explorar <span>↗</span></button>
+      </form>
+
+      <div class="section-heading">
+        <span>DESTINOS RÁPIDOS</span>
+        <span class="section-line"></span>
+      </div>
+      <nav class="shortcuts" aria-label="Destinos rápidos">
+        <button class="shortcut" data-url="https://www.google.com"><span class="shortcut-icon google">G</span><span>Google</span></button>
+        <button class="shortcut" data-url="https://www.tiktok.com"><span class="shortcut-icon tiktok">♪</span><span>TikTok</span></button>
+        <button class="shortcut" data-url="https://www.youtube.com"><span class="shortcut-icon youtube">▶</span><span>YouTube</span></button>
+        <button class="shortcut" data-url="https://www.wikipedia.org"><span class="shortcut-icon wiki">W</span><span>Wikipedia</span></button>
+      </nav>
+
+      <p class="hint">Consejo: algunas páginas bloquean la visualización integrada. Puedes abrirlas en una pestaña externa con el botón ↗.</p>
+    </section>
+
+    <section class="browser-view hidden" id="browserView">
+      <div class="browser-toolbar">
+        <button class="tool-button" id="backButton" title="Atrás" aria-label="Atrás">←</button>
+        <button class="tool-button" id="forwardButton" title="Adelante" aria-label="Adelante">→</button>
+        <button class="tool-button" id="reloadButton" title="Recargar" aria-label="Recargar">↻</button>
+        <form class="address-form" id="addressForm">
+          <span class="lock-icon">◎</span>
+          <input id="addressInput" aria-label="Dirección web" spellcheck="false">
+          <button type="submit" title="Ir">↵</button>
+        </form>
+        <button class="tool-button external-button" id="externalButton" title="Abrir en una pestaña nueva" aria-label="Abrir externamente">↗</button>
+        <button class="tool-button" id="homeToolbarButton" title="Página principal" aria-label="Página principal">⌂</button>
+      </div>
+      <div class="frame-wrap">
+        <div class="frame-notice" id="frameNotice">
+          <span class="notice-icon">✧</span>
+          <strong>La página puede no permitir la vista integrada.</strong>
+          <span>Si el contenido no aparece, utiliza «Abrir externamente».</span>
+        </div>
+        <iframe id="webFrame" title="Contenido web" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; autoplay; encrypted-media; picture-in-picture"></iframe>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>AKRURUS <span class="footer-star">✦</span></span>
+      <span>Tu universo. Tu exploración.</span>
+    </footer>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
