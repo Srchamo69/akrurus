@@ -1,25 +1,36 @@
-# Akrurus v2 — Galaxy Browser
 
-Sitio estático (HTML/CSS/JavaScript), sin backend, base de datos, APIs de pago ni dependencias de compilación.
 
-## Publicar en Netlify desde GitHub
+**Installation:**
 
-- Sube el contenido de este proyecto a la raíz del repositorio.
-- En Netlify usa la rama `main`.
-- Build command: vacío.
-- Publish directory: `.`.
-- No necesita Functions ni variables de entorno.
+1. Clone the repository:
+   ```
+   git clone [https://github.com/Echkyx/ForeverKyx-Web-Browser.git]
+   ```
 
-## Funciones
+2. Navigate to the project directory:
+   ```
+   cd your-repository
+   ```
 
-- Hasta 8 pestañas internas.
-- Solo un iframe activo a la vez para limitar memoria y CPU.
-- Búsquedas enviadas a Google.
-- Accesos rápidos y barra de direcciones.
-- Atrás/adelante dentro del historial temporal de cada pestaña.
-- Estado de pestañas solo en memoria: al recargar o cerrar la página se pierde.
-- La ruta principal permanece en `/akrurus/home`.
+3. Install dependencies:
+   ```
+   npm install
+   ```
 
-## Límites
+4. Create a `.env` file and specify your environment variables:
+   ```
+   EMBEDDED_LINK=https://example.com
+   PORT=3000
+   ```
 
-Es una interfaz de navegación basada en iframe, no un navegador independiente ni un proxy. Algunos sitios bloquean la inserción en iframes; usa el botón de abrir externamente. La dirección de la aplicación no oculta solicitudes de red ni registros de la red escolar o de los sitios visitados.
+5. Customize the `embed.html` file with the desired embedded link.
+
+6. Start the server:
+   ```
+   node index.js
+   ```
+
+7. Access the server at `http://localhost:3000` in your web browser.
+
+---
+
